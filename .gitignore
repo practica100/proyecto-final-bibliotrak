@@ -1,0 +1,13 @@
+node_modules/
+.env
+*.log
+dist/
+.DS_Store
+.claude/
+docs/
+
+
+
+
+
+
